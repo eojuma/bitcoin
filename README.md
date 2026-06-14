@@ -63,7 +63,7 @@ cmake --build build -- -j$(nproc)
 
 ## Regtest Commands & Example Logs
 
-Quick commands used during Day 1 to run `bitcoind` on regtest, create wallets, mine blocks, and inspect results.
+Quick commands used during to run `bitcoind` on regtest, create wallets, mine blocks, and inspect results.
 
 1) `bitcoin.conf` (example placed in a regtest datadir):
 
