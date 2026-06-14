@@ -28,3 +28,11 @@ cmake --build build -- -j$(nproc)
 	4. Decode a transaction (inputs/outputs, coinbase detection)
 	5. Block details (hash, height, nonce, previous hash, tx list)
 - Learned typed struct decoding vs loose map parsing and idiomatic Go error-as-value patterns for robust RPC handling.
+
+## Lightning Network (Day 3)
+
+- Compiled LND v0.21.0-beta from source using Go 1.22.2.
+- Configured and ran two independent LND nodes (Alice and Bob) on regtest for channel testing and payment experiments.
+- Resolved ZMQ integration by rebuilding Bitcoin Core with `-DWITH_ZMQ=ON` and updating `bitcoin.conf` with global `zmqpubrawblock` / `zmqpubrawtx` settings so LND and monitoring tools could subscribe to raw block/tx events.
+- Created and unlocked encrypted LND wallets for each node and verified peer connectivity.
+- [Add: channel opening, invoice payment, multi-hop routing results once completed]
