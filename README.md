@@ -16,3 +16,15 @@ cmake --build build -- -j$(nproc)
 
 - Ran a regtest node, created a wallet, mined 103+ blocks, and sent transactions to validate UTXOs and wallet state.
 - Explored RPC commands including `getblockchaininfo`, `listtransactions`, `gettransaction`, `getrawtransaction`, and `getblock` to inspect chain and transaction internals.
+
+## Bitcoin Explorer in Go (Day 2)
+
+- Built a CLI Bitcoin Explorer using only Go's standard library (`net/http`, `encoding/json`).
+- Implemented a JSON-RPC client with separate handlers for node-level (`callRPC`) and wallet-level (`callWalletRPC`) calls to keep authentication and endpoint handling explicit.
+- Five challenges completed:
+	1. Blockchain info (chain, blocks, difficulty)
+	2. Wallet balance
+	3. List recent transactions
+	4. Decode a transaction (inputs/outputs, coinbase detection)
+	5. Block details (hash, height, nonce, previous hash, tx list)
+- Learned typed struct decoding vs loose map parsing and idiomatic Go error-as-value patterns for robust RPC handling.
